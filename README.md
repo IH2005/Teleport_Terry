@@ -1,26 +1,23 @@
  
 
 
-> Open this page at [https://ih2005.github.io/Teleport_Terry/](https://ih2005.github.io/Teleport_Terry/)
+# Teleport Terry
+A 2D platformer built solo in MakeCode Arcade as a game-design course final project.
 
-## Use as Extension
+**Play it:** https://ih2005.github.io/Teleport_Terry/
 
-This repository can be added as an **extension** in MakeCode.
+## What it does
+Side-scrolling platformer where the player phases through black walls using a teleport ability.
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/ih2005/Teleport_Terry** and import
+## Teleport design decisions
+- Cooldown prevents spamming so levels keep their challenge.
+- Range limits restrict teleport so its not the whole map.
 
-## Edit this project
+## Stack
+MakeCode Arcade (block-based). The main.ts in this repo is auto-generated from the blocks; GitHub Pages hosts the playable build.
 
-To edit this repository in MakeCode.
+## Run / edit
+Import https://github.com/IH2005/Teleport_Terry in MakeCode Arcade and open the Blocks view.
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/ih2005/Teleport_Terry** and click import
-
-#### Metadata (used for search, rendering)
-
-* for PXT/arcade
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+## Role
+Solo developer: design, implementation, playtesting.
