@@ -7,7 +7,7 @@ A 2D platformer built solo in MakeCode Arcade as a game-design course final proj
 **Play it:** https://ih2005.github.io/Teleport_Terry/
 
 ## What it does
-Side-scrolling platformer where the player phases through black walls using a teleport ability.
+Side-scrolling platformer where the player phases through black walls using a teleport ability to reach the end.
 
 ## Teleport design decisions
 - Cooldown prevents spamming so levels keep their challenge.
